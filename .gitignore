@@ -1,0 +1,28 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+*.dll
+
+# Debug files
+*.dsYM/
+*.pdb
+
+# Build Folders
+build/
+bin/
+
+# VS Code
+.vscode/
+
+# Code::Blocks
+*.depend
+*.layout 
